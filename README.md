@@ -1,0 +1,1 @@
+# Sunny Computer CSC Centre\nResponsive website with Supabase-backed enquiry dashboard. Follow SETUP.md.

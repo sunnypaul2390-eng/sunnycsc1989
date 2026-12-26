@@ -1,0 +1,2 @@
+// Supabase Dashboard > Project Settings > API. Never paste service_role key here.
+window.SUNNY_CONFIG={SUPABASE_URL:"YOUR_SUPABASE_PROJECT_URL",SUPABASE_ANON_KEY:"YOUR_SUPABASE_ANON_PUBLIC_KEY",ADMIN_EMAIL:"cscsunny.admin@sunnycsc.in"};
